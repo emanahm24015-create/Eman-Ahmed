@@ -1,0 +1,348 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    height: 100vh;
+
+    min-height: 100vh;
+    background: url(14.jpg), linear-gradient(rgba(255, 0, 0, 0.6), rgba(0, 0, 255, 0.326), rgba(0, 0, 0, 0.5));
+    background-position: center;
+    background-size: cover;
+
+}
+
+.container {
+    width: 85%;
+    margin: 0 auto;
+}
+
+.header .nav {
+    background-color: rgb(255, 255, 255);
+    overflow: hidden;
+    padding: 18px 0;
+}
+
+.header .logo {
+    float: left;
+
+}
+
+.header .logo a {
+    color: darkblue;
+    text-decoration: none;
+    font-size: 30px;
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 100;
+    letter-spacing: 1px;
+}
+
+
+.header .main-nav {
+    float: right;
+}
+
+.header .main-nav ul li {
+    display: inline-block;
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    font-weight: 100;
+    letter-spacing: 1px;
+    color: darkblue;
+    font-size: 20px;
+    margin-right: 20px;
+    transition: all 1.5s;
+}
+
+.main-nav ul li a:hover {
+    color: blue;
+}
+
+
+
+
+
+.hero {
+    text-align: center;
+    width: 80%;
+    margin: 100px auto 0 auto;
+    padding: 30px 0;
+}
+
+.hero h1 {
+    font-size: 60px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: aliceblue;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+}
+
+hr {
+    /* background-color: aqua; */
+    /* border: none ; */
+    width: 50%;
+    margin: 20px auto;
+
+    border: solid 1px cyan;
+}
+
+.hero p {
+    color: aliceblue;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 25px 25%;
+    letter-spacing: 2px;
+    line-height: 1.5;
+}
+
+.hero a {
+    text-decoration: none;
+    color: aliceblue;
+    border: solid 2px cyan;
+    padding: 10px;
+    margin: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.design {
+    background-color: rgba(231, 228, 228, 0.792);
+    text-align: center;
+    padding: 25px;
+
+}
+
+.design h2 {
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 40px;
+    padding-bottom: 20px;
+    font-size: 36px;
+
+}
+
+.design p {
+    padding: 20px;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    font-size: 18px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: darkgrey;
+}
+
+.icons {
+    padding: 40px 0;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+
+.row {
+    width: 90%;
+    margin: auto;
+}
+
+.icon {
+    float: left;
+    width: 31%;
+    text-align: center;
+    padding: 20px;
+    /* letter-spacing: 2px; */
+
+}
+
+.icons img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+
+}
+
+.icon h3 {
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 10px;
+}
+
+.imgs {
+    padding: 40px 200px;
+    background-color: rgba(231, 228, 228, 0.863);
+    text-align: center;
+    margin: auto;
+
+}
+
+.imgs .info {
+
+    line-height: 1.5;
+    letter-spacing: 1px;
+}
+
+.info h2 {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.info p {
+    font-size: 20px;
+    color: darkgray;
+    margin-bottom: 25px;
+}
+
+.row1 {
+    margin: 0 auto;
+}
+
+.row1 .img {
+    float: left;
+    width: 31%;
+    margin: 1%;
+    position: relative;
+}
+
+.row1 img {
+    width: 95%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    background-color: rgba(48, 48, 251, 0.651);
+    display: none;
+    width: 100%;
+    height: 100%;
+}
+
+.overlay i {
+    color: aliceblue;
+    margin-top: 150px;
+    margin-left: 20px;
+}
+
+.img:hover .overlay {
+    display: block;
+}
+
+.contact {
+    background-blend-mode: multiply;
+    background: url(10.jpg), linear-gradient(rgba(0, 0, 0, .7), rgba(0, 0, 0, 0.97));
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 650px;
+    padding: 80px 0;
+    text-align: center;
+    color: aliceblue;
+    letter-spacing: 1px;
+    line-height: 1.5;
+}
+
+.contact h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    font-weight: bold;
+    text-transform: capitalize;
+
+}
+
+.contact-form input[type=text],
+input[type=email],
+textarea {
+    overflow: hidden;
+    width: 600px;
+    text-align: center;
+    margin: 20px auto;
+    display: block;
+    padding: 15px;
+}
+
+input,
+textarea {
+    background-color: transparent;
+}
+
+#submit {
+    color: aliceblue;
+    padding: 10px 25px;
+    font-size: 16px;
+    border: solid 1.5px cyan;
+    margin: 20px auto;
+    cursor: pointer;
+    display: block;
+}
+
+.contact-form input[type=checkbox] {
+    margin-right: 10px;
+    width: auto;
+    display: inline-block;
+}
+
+.contact-form label {
+    display: inline-block;
+    font-size: 18px;
+}
+
+.footer {
+    padding: 10px;
+    background-color: rgba(229, 229, 223, 0.717);
+    text-align: center;
+
+}
+
+.footer i {
+    margin: 4px;
+
+    background-color: rgb(248, 244, 238);
+    color: blue;
+    display: inline-block;
+    font-size: 20px;
+}
+.footer h4{
+    cursor: pointer;
+}
+@media (max-width: 1024px) {
+    .hero h1 { font-size: 45px; }
+    .hero p { margin: 10px 15%; }
+    .imgs { padding: 40px 100px; }
+    .contact-form input[type=text],
+    input[type=email],
+    textarea { width: 80%; }
+}
+
+@media (max-width: 768px) {
+    .header .logo, .header .main-nav { float: none; text-align: center; }
+    .main-nav ul li { display: block; margin: 10px 0; }
+    .hero h1 { font-size: 35px; }
+    .hero p { font-size: 16px; margin: 10px; }
+    .icon { width: 48%; margin: 1%; float: left; }
+    .row1 .img { width: 48%; margin: 1%; }
+    .imgs { padding: 40px 40px; }
+}
+
+@media (max-width: 576px) {
+    .icon { width: 100%; float: none; }
+    .row1 .img { width: 100%; float: none; margin: 10px 0; }
+    .hero h1 { font-size: 28px; }
+    .hero p { font-size: 14px; margin: 10px; }
+    .contact-form input[type=text],
+    input[type=email],
+    textarea { width: 90%; }
+    .footer i { display: block; margin: 10px auto; }
+}
+
+@media (max-width: 360px) {
+    .hero h1 { font-size: 22px; }
+    .hero p { font-size: 12px; }
+    .design h2 { font-size: 24px; }
+    .design p { font-size: 14px; }
+    .contact h2 { font-size: 24px; }
+}
